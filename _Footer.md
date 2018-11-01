@@ -5,10 +5,11 @@
 ![](https://github.com/logainlg/250632_STIW3054_A181/blob/master/250632_STIW3054_A181/Excel%20Output.png?raw=true)
 
 # Output
-https://github.com/logainlg/250632_STIW3054_A181/blob/master/250632_STIW3054_A181/Output.png?raw=true
+![](https://github.com/logainlg/250632_STIW3054_A181/blob/master/250632_STIW3054_A181/Output.png?raw=true)
+
 
 # UML Diagram
-
+![](https://github.com/logainlg/250632_STIW3054_A181/blob/master/250632_STIW3054_A181/UML%20Diagram.png?raw=true)
 
 ## Youtube link:https://www.youtube.com/watch?v=yJ7WpApYhS8&feature=youtu.be
 
